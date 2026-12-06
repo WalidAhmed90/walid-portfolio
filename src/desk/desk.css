@@ -1,0 +1,94 @@
+/* Developer's Desk page. Card styles (.glass, .project, .timeline…) come from App.css. */
+
+body.desk-page {
+  overflow: hidden; background: #14151a;
+  --cyan: #38c6d9; --desk-warm: #ffc88f;
+  --desk-glass: rgba(20, 22, 28, 0.86); --desk-line: rgba(255, 255, 255, 0.1);
+}
+
+.desk-scene { position: fixed; inset: 0; }
+
+.desk-top {
+  position: fixed; z-index: 20; top: 0; left: 0; right: 0;
+  display: flex; justify-content: space-between; align-items: center; padding: 18px 4vw;
+  pointer-events: none;
+}
+.desk-top > * { pointer-events: auto; }
+.desk-switch {
+  text-decoration: none; font-size: 13px; font-weight: 600; padding: 9px 16px; border-radius: 22px;
+  background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(10px); transition: border-color 0.2s;
+}
+.desk-switch:hover { border-color: var(--cyan); }
+
+.desk-hero {
+  position: fixed; z-index: 10; bottom: 96px; left: 4vw; max-width: 460px;
+  pointer-events: none; transition: opacity 0.5s, transform 0.5s;
+}
+.desk-hero.hide { opacity: 0; transform: translateX(-30px); }
+/* soft shade so the text reads over the floor */
+.desk-hero::before {
+  content: ''; position: absolute; z-index: -1; inset: -90px -140px -60px -12vw;
+  background: radial-gradient(ellipse at 30% 60%, rgba(14, 15, 19, 0.78), rgba(14, 15, 19, 0) 70%);
+}
+.desk-top, .desk-nav { transition: opacity 0.8s 0.2s; }
+body.desk-intro .desk-top, body.desk-intro .desk-nav { opacity: 0; pointer-events: none; }
+body.desk-intro .desk-top > * { pointer-events: none; }
+.desk-hero .eyebrow { color: var(--desk-warm); letter-spacing: 0.18em; text-transform: uppercase; font-size: 12px; }
+.desk-hero h1 { font-size: clamp(2.2rem, 4.4vw, 3.8rem); line-height: 1.02; letter-spacing: -1.5px; margin: 10px 0 8px; }
+.desk-hero .gradient-text { font-size: clamp(1.05rem, 1.8vw, 1.5rem); }
+.desk-hero .lead { font-size: 0.98rem; margin-top: 14px; }
+@keyframes desk-in { from { opacity: 0; transform: translateY(20px); } }
+
+.desk-tip {
+  position: fixed; z-index: 30; top: 0; left: 0; pointer-events: none;
+  padding: 9px 13px; border-radius: 12px; background: var(--desk-glass);
+  border: 1px solid var(--desk-line); border-left: 3px solid var(--cyan); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+.desk-tip b { display: block; font-size: 14px; }
+.desk-tip span { font-size: 12px; color: var(--muted); }
+
+.desk-nav {
+  position: fixed; z-index: 20; bottom: 22px; left: 50%; transform: translateX(-50%);
+  display: flex; gap: 6px; padding: 6px; border-radius: 30px;
+  background: rgba(20, 22, 28, 0.78); border: 1px solid var(--desk-line); backdrop-filter: blur(12px);
+  max-width: calc(100vw - 24px); overflow-x: auto;
+}
+.desk-nav button {
+  flex: none; font: inherit; font-size: 13px; color: var(--muted); cursor: pointer;
+  padding: 8px 14px; border-radius: 22px; border: 0; background: transparent; transition: all 0.2s;
+}
+.desk-nav button:hover { color: var(--text); background: rgba(255, 255, 255, 0.06); }
+.desk-nav button.on { color: #10161a; background: #e8e4dc; font-weight: 600; }
+
+.desk-panel {
+  position: fixed; z-index: 25; top: 76px; right: 3vw; bottom: 84px; width: min(46vw, 640px);
+  overflow-y: auto; border-radius: 28px;
+  transform: translateX(110%); opacity: 0; transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.4s;
+  scrollbar-width: thin;
+}
+.desk-panel.open { transform: none; opacity: 1; }
+.desk-panel .glass { background: var(--desk-glass); border-color: var(--desk-line); }
+.desk-panel-body { animation: desk-in 0.6s 0.15s both; }
+.desk-close {
+  position: sticky; top: 0; z-index: 2; margin-bottom: 10px; font: inherit; font-size: 13px; cursor: pointer;
+  padding: 8px 14px; border-radius: 20px; color: var(--text);
+  background: var(--desk-glass); border: 1px solid var(--desk-line);
+}
+.desk-panel .project-grid { grid-template-columns: 1fr; }
+
+@media (max-width: 900px) {
+  .desk-hero { top: 70px; bottom: auto; left: 18px; right: 18px; }
+  .desk-hero::before { display: none; }
+  .desk-hero .lead { display: none; }
+  .desk-panel { top: auto; left: 10px; right: 10px; bottom: 74px; width: auto; height: 56vh; transform: translateY(110%); }
+  .desk-panel.open { transform: none; }
+  .desk-panel .glass { padding: 20px; }
+  .desk-nav { left: 12px; right: 12px; transform: none; bottom: 14px; }
+}
+
+/* calmer, professional take on the shared gradient for this page */
+body.desk-page .gradient-text {
+  background: linear-gradient(90deg, #e8e4dc, var(--desk-warm));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}

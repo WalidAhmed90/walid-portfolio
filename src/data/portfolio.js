@@ -71,7 +71,7 @@ export const projects = [
     name: 'Feeling Blessed',
     type: 'Donation App · Android → Flutter',
     description:
-      'Owned the Blessed 10, Referral and Qurbani modules on the native app (Compose, Coroutines/Flow, Paging 3, multi-module Clean Architecture), then led the move to Flutter. I now ship Android and iOS from one codebase, solo.',
+      'Owned the Blessed 10, Referral and Qurbani modules on the native app (Compose, Coroutines/Flow, Paging 3, multi-module Clean Architecture), then led the move to Flutter with a feature-based Clean Architecture. I now ship Android and iOS from one codebase, solo.',
     tags: ['Flutter', 'Kotlin', 'Compose', 'Paging 3', 'Koin'],
     metric: { value: '10K+', label: 'Downloads' },
     color: ['#ff8a65', '#d84315'],

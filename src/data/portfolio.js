@@ -57,10 +57,10 @@ export const skills = [
 export const skillGroups = [
   { title: 'Languages', items: ['Kotlin', 'Java', 'Dart'] },
   { title: 'Frameworks & SDKs', items: ['Android SDK', 'Jetpack Compose', 'Flutter', 'Firebase SDK', 'Google Maps SDK'] },
-  { title: 'Architecture', items: ['MVVM', 'MVP', 'Clean Architecture'] },
+  { title: 'Architecture', items: ['MVVM', 'MVP', 'Clean Architecture', 'Multi-module', 'Feature-based'] },
   {
     title: 'Libraries',
-    items: ['Retrofit', 'Room', 'Hilt', 'LiveData', 'ViewModel', 'Navigation', 'WorkManager', 'ExoPlayer', 'Glide', 'Coil', 'GetX'],
+    items: ['Coroutines & Flow', 'Paging 3', 'Koin', 'Hilt', 'Retrofit', 'Room', 'LiveData', 'ViewModel', 'Navigation', 'WorkManager', 'ExoPlayer', 'Glide', 'Coil', 'GetX'],
   },
   { title: 'Backend & Data', items: ['REST', 'GraphQL', 'Firestore', 'Firebase Auth', 'Crashlytics'] },
   { title: 'Tools', items: ['Android Studio', 'Git', 'Postman', 'Figma', 'Play Console', 'Jira'] },
@@ -71,9 +71,9 @@ export const projects = [
     name: 'Feeling Blessed',
     type: 'Donation App · Android → Flutter',
     description:
-      'Owned the Blessed 10, Referral and Qurbani modules end-to-end on the native Android app, then led the rebuild in Flutter with Clean Architecture.',
-    tags: ['Android', 'Kotlin', 'Flutter', 'Firebase'],
-    metric: { value: '100%', label: 'Module ownership' },
+      'Owned the Blessed 10, Referral and Qurbani modules on the native app (Compose, Coroutines/Flow, Paging 3, multi-module Clean Architecture), then led the move to Flutter. I now ship Android and iOS from one codebase, solo.',
+    tags: ['Flutter', 'Kotlin', 'Compose', 'Paging 3', 'Koin'],
+    metric: { value: '10K+', label: 'Downloads' },
     color: ['#ff8a65', '#d84315'],
     emoji: '🤲',
     links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.nextgeni.feelingblessed&hl=en' }],
@@ -152,7 +152,7 @@ export const education = [
 
 export const achievements = [
   { icon: '📦', title: 'Published Flutter package', text: 'Power Switch Button, an animated switch widget on pub.dev.' },
-  { icon: '🛒', title: 'Shopify open source', text: "Contributor to Shopify's checkout-sheet-kit-android." },
+  { icon: '🛒', title: 'Shopify open source', text: 'Fixed a camera photo-capture bug in checkout-sheet-kit-android on the native Android side. PR merged.' },
   { icon: '🦈', title: 'GitHub Pull Shark', text: 'Earned the Pull Shark badge in October 2024.' },
 ]
 

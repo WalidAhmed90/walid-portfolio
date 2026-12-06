@@ -106,7 +106,7 @@ function drawIdeChrome(g, w, h) {
     g.fillText('Walid Ahmed', 1962, 222)
     g.font = `20px ${FONT}`
     g.fillText('Shipped apps', 1962, 256)
-    projects.forEach((p, i) => {
+    projects.slice(0, 4).forEach((p, i) => {
       const y = 305 + i * 128
       rr(g, 1955, y, 290, 110, 18, '#ffffff')
       rr(g, 1972, y + 22, 66, 66, 16, p.color[0])

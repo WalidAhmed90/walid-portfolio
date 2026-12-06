@@ -12,7 +12,7 @@ export const profile = {
   location: 'Karachi, Pakistan',
   photo: './walid.png',
   email: 'walidkhan345@gmail.com',
-  resume: 'https://walidahmed90.github.io/walid-portfolio/Walid%20Ahmed%20Resume%202025.pdf',
+  resume: './Walid_Ahmed_Resume_2026.pdf',
   bio: `I'm an Android & Flutter engineer who turns ideas into fast, reliable apps people actually enjoy using.
 I care about clean architecture, smooth UI, and shipping production-ready code to the Play Store and App Store.`,
 }
@@ -69,10 +69,11 @@ export const skillGroups = [
 export const projects = [
   {
     name: 'Feeling Blessed',
-    type: 'Donation App · Android',
-    description: 'Built the Blessed 10, Referral and Qurbani modules for a donation platform, increasing user engagement by 25%.',
-    tags: ['Android', 'Kotlin', 'Firebase', 'Room DB'],
-    metric: { value: '+25%', label: 'Engagement' },
+    type: 'Donation App · Android → Flutter',
+    description:
+      'Owned the Blessed 10, Referral and Qurbani modules end-to-end on the native Android app, then led the rebuild in Flutter with Clean Architecture.',
+    tags: ['Android', 'Kotlin', 'Flutter', 'Firebase'],
+    metric: { value: '100%', label: 'Module ownership' },
     color: ['#ff8a65', '#d84315'],
     emoji: '🤲',
     links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.nextgeni.feelingblessed&hl=en' }],
@@ -86,6 +87,16 @@ export const projects = [
     color: ['#4fc3f7', '#01579b'],
     emoji: '🏨',
     links: [{ label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.siro.android&hl=en' }],
+  },
+  {
+    name: 'Trikl',
+    type: 'Fintech · Android',
+    description: 'Built custom selfie and ID-card cropping for KYC onboarding, and remote configuration so features can change without an app release.',
+    tags: ['Android', 'Kotlin', 'KYC', 'Remote Config'],
+    metric: { value: 'KYC', label: 'Onboarding' },
+    color: ['#80cbc4', '#00695c'],
+    emoji: '🪪',
+    links: [], // client project, no public store link
   },
   {
     name: 'Vital Tea',
@@ -105,7 +116,7 @@ export const projects = [
     type: 'Flutter Package · Open Source',
     description: 'A customizable, animated power-switch widget published on pub.dev for the Flutter community.',
     tags: ['Flutter', 'Package', 'Animation'],
-    metric: { value: '150', label: 'Pub points' },
+    metric: { value: '140', label: 'Pub points' },
     color: ['#b388ff', '#4527a0'],
     emoji: '⏻',
     links: [{ label: 'pub.dev', url: 'https://pub.dev/packages/power_switch_button' }],
@@ -114,16 +125,16 @@ export const projects = [
 
 export const experience = [
   {
-    role: 'Application Engineer II',
-    company: 'Next Generation Innovation',
+    role: 'Application Engineer, Android',
+    company: 'Next Generation Innovations (NextGenI)',
     period: 'Sep 2022 – Present',
-    text: 'Leading mobile app development, mentoring junior developers and architecting scalable solutions for enterprise clients.',
+    text: 'Owning fintech, hospitality and charity apps end-to-end, including leading the Feeling Blessed migration from native Android to Flutter.',
   },
   {
     role: 'Android & Flutter Developer',
     company: 'IDEAZSHUTTLE',
     period: 'Nov 2021 – Aug 2022',
-    text: 'Built cross-platform apps with Flutter alongside native Android, delivering high-quality user experiences.',
+    text: 'Built the Vital Tea app end-to-end on Android and its Flutter iOS version, plus e-commerce, POS and delivery apps.',
   },
   {
     role: 'Android Developer',

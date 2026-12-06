@@ -188,7 +188,7 @@ function ProjectsApp() {
       <AppHeader title="My Apps" subtitle="Installed · Published" />
       <div className="os-list">
         {projects.map((p) => (
-          <a key={p.name} className="os-store-row" href={p.links[0].url} target="_blank" rel="noreferrer">
+          <a key={p.name} className="os-store-row" href={p.links[0]?.url} target="_blank" rel="noreferrer">
             <span className="os-store-icon" style={{ background: `linear-gradient(135deg, ${p.color[0]}, ${p.color[1]})` }}>
               {p.emoji}
             </span>
@@ -196,7 +196,7 @@ function ProjectsApp() {
               <b>{p.name}</b>
               <small>{p.type}</small>
             </span>
-            <span className="os-store-btn">Open</span>
+            <span className="os-store-btn">{p.links.length ? 'Open' : 'Client'}</span>
           </a>
         ))}
       </div>

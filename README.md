@@ -25,9 +25,11 @@ npm run dev
 npm run build
 git clone https://github.com/WalidAhmed90/walid-portfolio.git /tmp/walid-site
 cd /tmp/walid-site
-find . -mindepth 1 -maxdepth 1 ! -name .git ! -name 'Walid Ahmed Resume 2025.pdf' -exec rm -rf {} +
+find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
 cp -R ~/StudioProjects/Walid-Ahmed-portfolio/dist/. . && touch .nojekyll
+# old resume links keep working: serve the current resume at the 2025 address too
+cp Walid_Ahmed_Resume_2026.pdf 'Walid Ahmed Resume 2025.pdf'
 git add -A && git commit -m "Update site" && git push origin main
 ```
 
-Keep `Walid Ahmed Resume 2025.pdf` on `main`: the "Download resume" button links to it.
+The resume lives in `public/Walid_Ahmed_Resume_2026.pdf`. To update it, replace that file (or add a new one and change `profile.resume` in `src/data/portfolio.js`).

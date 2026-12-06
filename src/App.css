@@ -136,6 +136,7 @@ a { color: inherit; }
 .project > p { font-size: 13.5px; color: #c3cae6; line-height: 1.6; margin-bottom: 14px; }
 .project-links { display: flex; gap: 14px; margin-top: 16px; }
 .project-links a { font-size: 13px; font-weight: 600; color: var(--cyan); text-decoration: none; }
+.project-links .project-private { font-size: 13px; color: var(--muted); }
 
 /* experience */
 .timeline { list-style: none; position: relative; padding-left: 26px; }

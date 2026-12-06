@@ -118,7 +118,7 @@ export function Projects() {
   return (
     <div className="glass wide">
       <SectionTitle app="My Apps" title="Apps I've shipped">
-        Real products used by real people, live on the Play Store and App Store.
+        Real products used by real people, from store apps to client work.
       </SectionTitle>
       <div className="project-grid">
         {projects.map((p) => (
@@ -141,9 +141,13 @@ export function Projects() {
               ))}
             </div>
             <div className="project-links">
-              {p.links.map((l) => (
-                <a key={l.label} href={l.url} target="_blank" rel="noreferrer">{l.label} ↗</a>
-              ))}
+              {p.links.length ? (
+                p.links.map((l) => (
+                  <a key={l.label} href={l.url} target="_blank" rel="noreferrer">{l.label} ↗</a>
+                ))
+              ) : (
+                <span className="project-private">Client project · not publicly listed</span>
+              )}
             </div>
           </article>
         ))}

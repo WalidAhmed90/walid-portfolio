@@ -21,8 +21,9 @@
   a { color: var(--blue); }
   h1 { margin: 0; font-size: 20pt; font-weight: 700; color: var(--navy); letter-spacing: -0.2px; }
   .headline { margin: 1px 0 6px; font-size: 11.5pt; font-weight: 600; color: var(--blue); }
-  .contact { color: var(--grey); font-size: 9pt; padding-bottom: 12px; border-bottom: 1px solid #c9ccd2; }
+  .contact { color: var(--grey); font-size: 9pt; line-height: 1.55; padding-bottom: 10px; border-bottom: 1px solid #c9ccd2; }
   .contact span { margin: 0 6px; color: #a0a5ad; }
+  .contact a { text-decoration: none; }
 
   h2 {
     margin: 14px 0 6px; padding-bottom: 3px; border-bottom: 1.6px solid var(--navy);
@@ -43,22 +44,24 @@
   li::marker { font-size: 8pt; }
 
   .skills p { margin: 3px 0; }
-  .skills b, .links b { color: var(--navy); }
-  .links p { margin: 2px 0; }
-  .keep { break-inside: avoid; }
+  .skills b { color: var(--navy); }
+    .keep { break-inside: avoid; }
 </style>
 </head>
 <body>
   <h1>Walid Ahmed</h1>
   <div class="headline">Android &amp; Flutter Developer</div>
-  <div class="contact">Karachi, Pakistan<span>|</span>+92 312 2990486<span>|</span>walidkhan345@gmail.com</div>
+  <div class="contact">
+    Karachi, Pakistan<span>|</span>+92 312 2990486<span>|</span>walidkhan345@gmail.com<br />
+    <a href="https://www.linkedin.com/in/walid-ahmed-470b24199/">linkedin.com/in/walid-ahmed-470b24199</a><span>|</span><a href="https://github.com/WalidAhmed90">github.com/WalidAhmed90</a><span>|</span><a href="https://walidahmed90.github.io/walid-portfolio/">walidahmed90.github.io/walid-portfolio</a>
+  </div>
 
   <h2>Professional Summary</h2>
   <p>
-    Mobile Application Developer with 5+ years of experience — 4+ years in native Android and 1+ year in Flutter — building
-    scalable, user-focused applications across fintech, hospitality, and charity domains. Delivered end-to-end ownership on
-    production apps including a full native-to-Flutter migration. Active open-source contributor and published Flutter package
-    author, with a growing focus on integrating AI tooling into development and content workflows.
+    Android &amp; Flutter developer with 5+ years of experience — 4+ years in native Android and 1+ year in Flutter — building
+    scalable, user-focused apps across fintech, hospitality, and charity domains. Owns features end-to-end on production apps
+    and led a full native-to-Flutter migration. Published Flutter package author and open-source contributor who uses AI coding
+    tools to ship faster.
   </p>
 
   <h2>Professional Experience</h2>
@@ -87,7 +90,7 @@
   <div class="desc">App designed for secure onboarding and identity verification.</div>
   <ul>
     <li>Implemented remote configuration management to enable dynamic feature updates without app releases.</li>
-    <li>Built custom selfie and ID-card cropping functionality (10% contribution) to streamline KYC verification.</li>
+    <li>Built custom selfie and ID-card cropping to streamline KYC verification.</li>
   </ul>
 
   <div class="job"><b>Android &amp; Flutter Developer</b><span class="co">IDEAZSHUTTLE</span><span class="when">Nov 2021 – Aug 2022</span></div>
@@ -110,8 +113,7 @@
   <div class="job"><b>Android Developer</b><span class="co">OrderCall Pvt Ltd</span><span class="when">Jun 2021 – Oct 2021</span></div>
   <div class="desc">Platform enabling retailers to order wholesale products directly from suppliers.</div>
   <ul>
-    <li>Contributed to the Profile module and performed ongoing app maintenance to improve performance and reliability.</li>
-    <li>Refactored code and optimized existing features for a smoother user experience (10% contribution).</li>
+    <li>Built features in the Profile module and refactored existing code to improve performance, reliability, and user experience.</li>
   </ul>
 
   <div class="skills keep">
@@ -123,14 +125,13 @@
       SharedPreferences</p>
     <p><b>APIs &amp; Services:</b> REST APIs, GraphQL APIs, Firebase, Google Maps</p>
     <p><b>Platform &amp; Deployment:</b> Git/GitHub, Android Studio, Google Play Console, App Store Deployment</p>
-    <p><b>AI-assisted development:</b> Using AI coding tools (Cursor, Copilot) to speed up debugging and feature turnaround; independently
-      exploring AI content pipelines and local LLM/voice-cloning tooling</p>
+    <p><b>AI-assisted development:</b> Cursor and Copilot to speed up debugging and feature turnaround</p>
   </div>
 
   <div class="keep">
     <h2>Achievements &amp; Open-Source Contributions</h2>
     <ul>
-      <li>Published Flutter package: Power Switch Button — a customizable power switch UI widget, available on pub.dev.</li>
+      <li>Published Flutter package: Power Switch Button — a customizable power switch UI widget, available on <a href="https://pub.dev/packages/power_switch_button">pub.dev</a>.</li>
       <li>Open-source contributor to Shopify's checkout-sheet-kit-android.</li>
       <li>Earned GitHub Pull Shark badge for successful open-source contributions (Oct 2024).</li>
     </ul>
@@ -153,22 +154,10 @@
     <p style="color: var(--grey)">Iqra University, Karachi<span style="margin: 0 7px">|</span>Jan 2016 – Jan 2020<span style="margin: 0 7px">|</span>GPA: 3.21</p>
   </div>
 
-  <div class="links keep">
-    <h2>Links</h2>
-    <p><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/walid-ahmed-470b24199/">linkedin.com/in/walid-ahmed-470b24199</a></p>
-    <p><b>GitHub:</b> <a href="https://github.com/WalidAhmed90">github.com/WalidAhmed90</a></p>
-    <p><b>Flutter Package:</b> <a href="https://pub.dev/packages/power_switch_button">pub.dev/packages/power_switch_button</a></p>
-    <p><b>Portfolio:</b> <a href="https://walidahmed90.github.io/walid-portfolio/">walidahmed90.github.io/walid-portfolio</a></p>
-  </div>
-
   <div class="keep">
     <h2>Languages</h2>
     <p>English (Moderate) &nbsp;•&nbsp; Urdu (Fluent)</p>
   </div>
 
-  <div class="keep">
-    <h2>Interests</h2>
-    <p>Teaching &amp; Mentorship, Cricket, Building Mobile Apps, Traveling</p>
-  </div>
 </body>
 </html>

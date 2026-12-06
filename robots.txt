@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://walidahmed90.github.io/walid-portfolio/sitemap.xml
